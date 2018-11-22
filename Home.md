@@ -1,5 +1,7 @@
 **Project Overview**
 
+![InstantObject Logo](instantobjects_logo.gif)
+
 InstantObjects is an integrated framework for developing object-oriented business solutions with Embarcadero Delphi. 
 
 The framework provides the foundation for the development process as well as the engine that powers the final application.
