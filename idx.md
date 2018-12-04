@@ -1,3 +1,4 @@
+----
 **InstantObjects Help Index**
 ----
 [Adding Business Rules](hs240)
