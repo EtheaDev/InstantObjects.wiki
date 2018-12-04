@@ -1,5 +1,5 @@
 * [Home](home.md)
-* [Glossary](hs20.md)
+* [Glossary](wiki/hs20)
 * [Installing InstantObjects](hs40.md)
 * [User Guide for InstantObjects](hs50.md)
   * [Creating the Business Model](hs70.md)
