@@ -1,12 +1,14 @@
-**Project Overview**
+# **InstantObjects for Delphi**
 
-![InstantObject Logo](instantobjects_logo.gif)
+![img](http://ethea.it/docs/InstantObjects/instantobjects_logo.gif)
 
-InstantObjects is an integrated framework for developing object-oriented business solutions with Embarcadero Delphi. 
+Welcome to InstantObjects, the integrated framework for developing object-oriented business solutions in Delphi (from 2010 to 10.3 Rio version)
 
-The framework provides the foundation for the development process as well as the engine that powers the final application.
+InstantObjects is a RAD technology that enables creation of applications based on persistent business objects. It simplifies the process of realizing ideas into products; shortens time-to-market, and helps keep business focus.
 
-InstantObjects offers:
+Even though it is still a bolted-on technology, InstantObjects integrates with the Delphi IDE and Object Pascal in a simple, flexible and intuitive manner. There are no sophisticated environments that have to be comprehended before application development can begin.
+
+**InstantObjects offers:**
 
 * Model realization in the Delphi IDE via integrated two-way tools.
 
@@ -14,7 +16,29 @@ InstantObjects offers:
 
 * Object presentation via standard data-aware controls.
 
-Project Status
+**Project Status**
 The project is still managed by [Ethea S.r.l.](http://ethea.it/eng_default.asp), an italian company that uses InstantObjects for [InstantSolution Framework](http://ethea.it/eng_instantsolutions.htm#panoramica).
+
+You can find more information about this Open-Source project at:  
+
+[github.com/EtheaDev/InstantObjects](https://github.com/EtheaDev/InstantObjects/)
+
+InstantObjects source files are released under the Mozilla Public License Version 1.1. You may obtain a copy of the License at 
+
+[www.mozilla.org/MPL/MPL-1.1.html](http://www.mozilla.org/MPL/MPL-1.1.html)
+
+**See also:**
+
+[Help Index](index.md)
+
+[Installing InstantObjects](hs40.md)
+
+[User Guide](hs50.md)
+
+[Learning the Primer Demo](hs460.md)
+
+[Glossary](hs20.md)
+
+**Contributors are welcome**
 
 All InstantObjects users are invited to join us in the [GitHub Project](https://github.com/EtheaDev/InstantObjects)!
