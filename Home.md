@@ -29,15 +29,15 @@ InstantObjects source files are released under the Mozilla Public License Versio
 
 **See also:**
 
-[Help Index](index.md)
+[Help Index](wiki/index)
 
-[Installing InstantObjects](hs40.md)
+[Installing InstantObjects](wiki/hs40)
 
-[User Guide](hs50.md)
+[User Guide](wiki/hs50)
 
-[Learning the Primer Demo](hs460.md)
+[Learning the Primer Demo](wiki/hs460)
 
-[Glossary](hs20.md)
+[Glossary](wiki/hs20)
 
 **Contributors are welcome**
 
