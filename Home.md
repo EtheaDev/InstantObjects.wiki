@@ -31,6 +31,8 @@ InstantObjects source files are released under the Mozilla Public License Versio
 
 [Help Index](index)
 
+[Project structure](hs30)
+
 [Installing InstantObjects](hs40)
 
 [User Guide](hs50)

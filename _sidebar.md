@@ -1,5 +1,6 @@
 * [Home](home)
 * [Glossary](hs20)
+* [Project structure](hs30)
 * [Installing InstantObjects](hs40)
 * [User Guide for InstantObjects](hs50)
 * [Creating the Business Model](hs70)
