@@ -23,9 +23,9 @@ You can find more information about this Open-Source project at:
 
 [github.com/EtheaDev/InstantObjects](https://github.com/EtheaDev/InstantObjects/)
 
-InstantObjects source files are released under the Mozilla Public License Version 1.1. You may obtain a copy of the License at 
+InstantObjects source files are released under the Mozilla Public License Version 2.0. 
 
-[www.mozilla.org/en-US/MPL/2.0/](https://www.mozilla.org/en-US/MPL/2.0/)
+You may obtain a copy of the License at [www.mozilla.org/en-US/MPL/2.0/](https://www.mozilla.org/en-US/MPL/2.0/)
 
 **See also:**
 
