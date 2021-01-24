@@ -16,12 +16,10 @@ Even though it is still a bolted-on technology, InstantObjects integrates with t
 
 * Object presentation via standard data-aware controls.
 
+* Serialization/Deserialization of object using [delphi-neon](https://github.com/paolo-rossi/delphi-neon) library
+
 **Project Status**
 The project is still managed by [Ethea S.r.l.](http://ethea.it/eng_default.asp), an italian company that uses InstantObjects for [InstantSolution Framework](http://ethea.it/eng_instantsolutions.htm#panoramica).
-
-You can find more information about this Open-Source project at:  
-
-[github.com/EtheaDev/InstantObjects](https://github.com/EtheaDev/InstantObjects/)
 
 InstantObjects source files are released under the Mozilla Public License Version 2.0. 
 
