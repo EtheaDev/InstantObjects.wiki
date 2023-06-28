@@ -1,3 +1,4 @@
+﻿## Index of InstantObjects Manual
 * [Glossary](hs20)
 * [Installing InstantObjects](hs40)
 * [User Guide for InstantObjects](hs50)
