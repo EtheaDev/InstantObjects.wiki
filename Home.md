@@ -1,6 +1,6 @@
-# **InstantObjects for Delphi**
+﻿# **InstantObjects for Delphi**
 
-![InstantObject Logo](https://github.com/EtheaDev/InstantObjects/wiki/instantobjects_logo.gif)
+![InstantObject Logo](instantobjects_logo.gif)
 
 Welcome to InstantObjects, the integrated framework for developing object-oriented business solutions in Delphi (from 2010 to 11 Alexandria version)
 
