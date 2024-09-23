@@ -44,8 +44,7 @@ InstantObjects contains over 400 Unit Tests written for DUnitX and ubMock framew
 
 From 3.0 version is also compatible with TestInsight test framework.
 
-![TestInsight Running](/Tests/TestInsightRunning.png)
-
+![TestInsight Running](https://raw.githubusercontent.com/wiki/EtheaDev/InstantObjects/TestInsightRunning.png)
 
 **Release Notes**
 
